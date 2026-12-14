@@ -378,6 +378,7 @@
   orcid: 0000-0003-1802-1777
   plugin: orcid.py
   file: orcid.yaml
+  image: images/journals/journal_of_clinical_medicine.svg
 - id: doi:10.1101/2025.05.08.25327248
   title: 'Comparative Safety of Second-Line Antihyperglycemic Agents in Older Adults
     with Type 2 Diabetes: A Multinational Real-World Evidence From LEGEND-T2DM'
@@ -1875,6 +1876,7 @@
   orcid: 0000-0003-1802-1777
   plugin: orcid.py
   file: orcid.yaml
+  image: images/journals/pharmaceuticals.svg
 - id: doi:10.2196/21547
   title: 'Implementation of the COVID-19 Vulnerability Index Across an International
     Network of Health Care Data Sets: Collaborative External Validation Study'
