@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   build-preview:
-    runs-on: ubuntu-latest
+    # pinned: Ruby 3.1 gems fail to install on newer ubuntu-latest images
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Debug dump
