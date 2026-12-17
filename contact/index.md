@@ -13,7 +13,7 @@ If you are interested, please send your CV and brief research statement to our [
 **Open position(s)**
 
 - MS/PhD/integrated PhD (전일제 대학원생, 석사/박사/석박사통합 가능) [Job description](https://go.hibrain.io/s/0HeiAkC8OBhn6eE0b-odi)
-- Research Professor (연구교수) : 박사학위 소지(예정) 자, 의료정보학/의료인공지능 분야 우대
+- Research Professor (연구교수) : 박사학위 취득 후 3년 이상 경력자, 의료정보학/의료인공지능 분야 우대
 
 
 **Contact**
