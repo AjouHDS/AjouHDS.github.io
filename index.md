@@ -31,7 +31,7 @@ recruiting: true
 <div class="cta">
   <div>
     <h2>We're recruiting</h2>
-    <p>Open positions for MS / PhD / integrated MS-PhD students and research instructors (NLP, LLM, AI agents preferred).</p>
+    <p>Open positions for MS / PhD / integrated MS-PhD students and research professors (medical informatics, medical AI preferred).</p>
   </div>
   <a href="{{ "contact" | relative_url }}">See open positions <i class="fa-solid fa-arrow-right"></i></a>
 </div>
