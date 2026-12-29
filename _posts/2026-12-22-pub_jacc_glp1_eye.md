@@ -4,6 +4,7 @@ author: chungsoo-kim
 tags:
   - notice
   - lab
+image: images/post_images/261222_jacc_glp1_mk.jpg
 ---
 
 A paper by Prof. Chungsoo Kim of the Ajou Health Data Science Lab and collaborators at Yale School of Medicine, published in the Journal of the American College of Cardiology (JACC) on December 15, 2026, has been featured in the media (Maeil Business Newspaper, December 22, 2026).
@@ -27,3 +28,5 @@ The findings do not call for changing current treatment practice, but patients w
 이번 결과만으로 기존 치료 방침을 바꿀 필요는 없지만, 약물치료 중 갑작스러운 시력 저하나 시각 이상이 나타나면 신속하게 안과 진료를 받을 것을 권고합니다.
 
 기사 원문 (Original article): [“위고비·마운자로, 실명 위험 안높여”…아주대·예일대 연구발표 - 매일경제](https://www.mk.co.kr/news/society/12240164)
+
+{% include figure.html image="images/post_images/261222_jacc_glp1_mk.jpg" caption="아주대병원 전경 (사진: 아주대, 매일경제 기사)" %}
